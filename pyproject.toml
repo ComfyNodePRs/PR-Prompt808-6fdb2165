@@ -1,0 +1,26 @@
+[project]
+name = "prompt808"
+description = "Vision-LLM prompt generation for ComfyUI — analyze your images, build a style library, and generate prompts matching your aesthetic"
+version = "1.0.2"
+license = {file = "LICENSE"}
+dependencies = [
+    "transformers",
+    "torch",
+    "huggingface-hub",
+    "accelerate",
+    "bitsandbytes",
+    "psutil",
+    "sentence-transformers",
+    "scikit-learn",
+    "python-multipart",
+    "Pillow",
+]
+
+[project.urls]
+Repository = "https://github.com/Machete3000/Prompt808"
+Homepage = "https://prompt808.com"
+
+[tool.comfy]
+PublisherId = "machete3000"
+DisplayName = "Prompt808"
+Icon = "camera"
